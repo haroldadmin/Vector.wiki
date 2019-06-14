@@ -37,9 +37,9 @@ Vector borrows from the design of both MvRx and Roxie, and I would like to since
 * Vector does not have an opinion regarding what `Views` should be in your app. We supply a convenient `VectorFragment` abstract class in the library, but it is not necessary to use it. While the sample app in the repository uses `Fragments`, you are free to choose whatever you like. The current state is exposed to the View through a `LiveData` object, so it helps if your View class is a `LifecycleOwner`.
 
 ### Building Blocks
-* [Vector ViewModel](Vector-ViewModel.md)
-* [Vector State](Vector-State.md)
-* [Vector Fragment](Vector-Fragment.md)
+* [Vector ViewModel](https://github.com/haroldadmin/Vector/wiki/Vector-ViewModel)
+* [Vector State](https://github.com/haroldadmin/Vector/wiki/Vector-State)
+* [Vector Fragment](https://github.com/haroldadmin/Vector/wiki/Vector-Fragment)
 
 ## Further Reading
 * [Hannes Dorfmann blog series on MVI](http://hannesdorfmann.com/android/mosby3-mvi-1)
