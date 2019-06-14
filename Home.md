@@ -32,14 +32,14 @@ Mobius is another popular MVI framework by Spotify, and is also recommended by a
 Vector borrows from the design of both MvRx and Roxie, and I would like to sincerely thank the developers of both of them.
 
 ### Vector's approach to MVI
-* Vector recommends using a Kotlin Data Class to represent the UI Model. Your model class should implement the [VectorState](vector_state.md) interface.
+* Vector recommends using a Kotlin Data Class to represent the UI Model. Your model class should implement the [VectorState](Vector-State.md) interface.
 * Intents are regular lambdas in Vector. State reducers are of the type `S.() -> S`, where S is a model class implementing the `VectorState` interface.
 * Vector does not have an opinion regarding what `Views` should be in your app. We supply a convenient `VectorFragment` abstract class in the library, but it is not necessary to use it. While the sample app in the repository uses `Fragments`, you are free to choose whatever you like. The current state is exposed to the View through a `LiveData` object, so it helps if your View class is a `LifecycleOwner`.
 
 ### Building Blocks
-* [Vector ViewModel](vector_viewmodel.md)
-* [Vector State](vector_state.md)
-* [Vector Fragment](vector_fragment.md)
+* [Vector ViewModel](Vector-ViewModel.md)
+* [Vector State](Vector-State.md)
+* [Vector Fragment](Vector-Fragment.md)
 
 ## Further Reading
 * [Hannes Dorfmann blog series on MVI](http://hannesdorfmann.com/android/mosby3-mvi-1)
